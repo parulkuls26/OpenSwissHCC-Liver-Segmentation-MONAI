@@ -87,6 +87,26 @@ The complete project report is available in this repository as `MonAI.pdf` and i
 
 The reported mean Dice was calculated across seven liver-containing validation slices. The highest individual slice Dice was observed for slice 49.
 
+
+## Segmentation Visualisations
+
+### Figure 1. MRI and Manual Liver Annotation
+
+![MRI and manual liver annotation](./MRI_manual_annotation.png)
+
+### Figure 2. Predicted versus Manual Liver Segmentation
+
+![MONAI segmentation comparison](./MONAI_segmentation_comparison.png)
+
+Comparison of predicted and manually annotated liver boundaries following 16 epochs of training.
+
+### Figure 3. Model Training and Validation
+
+![Training and validation loss](./training_validation_loss.png)
+
+Training and validation loss progression across 16 epochs.
+
+
 ## Key Findings
 
 - The 2D U-Net demonstrated within-patient liver segmentation learning.
