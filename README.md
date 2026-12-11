@@ -210,14 +210,18 @@ The accompanying PDF contains the complete computational workflow, code implemen
 
 ## Data Availability and Attribution
 
-The imaging data and reference segmentation annotations originate from the publicly available OpenSwissHCC dataset.
+The imaging data and reference segmentation annotations used in this project originate from the publicly available OpenSwissHCC dataset.
 
-- Dataset: https://doi.org/10.5281/zenodo.21992461
-- Associated publication: https://doi.org/10.1038/s41597-026-08506-3
+- **Dataset:** [OpenSwissHCC – Zenodo](https://doi.org/10.5281/zenodo.21992461)
+- **Associated publication:** [Cazzagon et al. (2026), Scientific Data](https://doi.org/10.1038/s41597-026-08506-3)
+- **Dataset licence:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
-The original dataset creators are acknowledged for making these research resources available.
+The CC BY 4.0 licence permits sharing, redistribution and adaptation of the dataset, provided appropriate attribution is maintained.
 
-Access, reuse and redistribution of the original imaging data are subject to the licensing terms specified by the dataset providers.
+The MRI visualisations presented in this repository are derived from OpenSwissHCC. Image preprocessing, resizing, segmentation predictions, probability maps and analytical visualisations were performed as part of this independent computational research project.
+
+The original dataset creators are gratefully acknowledged.
+
 
 ## References
 
