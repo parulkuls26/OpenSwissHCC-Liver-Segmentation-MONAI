@@ -90,21 +90,58 @@ The reported mean Dice was calculated across seven liver-containing validation s
 
 ## Segmentation Visualisations
 
-### Figure 1. MRI and Manual Liver Annotation
+### Figure 1. Predicted versus Manual Liver Segmentation
+
+<p align="center">
+  <img src="./MONAI_segmentation_comparison.png" width="650">
+</p>
+
+Comparison of manual liver boundaries (green) and MONAI U-Net predictions (red) for validation slice 49 after 16 training epochs.
+
+**Individual slice Dice: 0.9565 | Probability threshold: 0.7**
+
+---
+
+### Figure 2. MRI and Manual Liver Annotation
 
 ![MRI and manual liver annotation](./MRI_manual_annotation.png)
 
-### Figure 2. Predicted versus Manual Liver Segmentation
+Arterial-phase axial MRI and corresponding manual liver segmentation boundary, displayed using the radiological orientation convention.
 
-![MONAI segmentation comparison](./MONAI_segmentation_comparison.png)
+---
 
-Comparison of predicted and manually annotated liver boundaries following 16 epochs of training.
+### Figure 3. U-Net Predicted Probability Map
 
-### Figure 3. Model Training and Validation
+![U-Net liver probability map](./liver_probability_map.png)
 
-![Training and validation loss](./training_validation_loss.png)
+Visualisation of the predicted liver probability distribution, supporting the investigation of segmentation threshold sensitivity.
 
-Training and validation loss progression across 16 epochs.
+---
+
+### Figure 4. Training and Validation Loss
+
+<p align="center">
+  <img src="./training_validation_loss.png" width="650">
+</p>
+
+Training and validation DiceCE loss progression during the first six epochs of model training.
+
+---
+
+### Figure 5. Anatomical Orientation and Spatial Verification
+
+![MRI orientation verification](./MRI_orientation_verification.png)
+
+Comparison of the original NIfTI MRI and resized MONAI input to verify anatomical orientation and image–mask correspondence.
+
+---
+
+## Complete Project Report
+
+**[View the complete project report (MonAI.pdf)](./MonAI.pdf)**
+
+The complete report contains the Python implementation, computational methodology, experimental outputs, additional visualisations, quantitative evaluation, conclusions and methodological limitations.
+
 
 
 ## Key Findings
