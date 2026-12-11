@@ -7,6 +7,23 @@ This project implements an end-to-end deep learning workflow for anatomical live
 
 A 2D U-Net architecture was implemented using MONAI and PyTorch to investigate the feasibility of liver segmentation, with particular emphasis on medical image preprocessing, anatomical orientation, model implementation and quantitative segmentation evaluation.
 
+## Project Documentation
+
+**[View the complete project report (MonAI.pdf)](./MonAI.pdf)**
+
+The complete project report is available in this repository as `MonAI.pdf` and includes:
+
+- Step-by-step computational workflow and Python code.
+- MRI data exploration and preprocessing.
+- Anatomical orientation and image–mask alignment verification.
+- MONAI-based 2D U-Net implementation.
+- Model training and validation outputs.
+- Quantitative segmentation performance and learning curves.
+- Probability threshold and per-slice performance analysis.
+- MRI visualisations and segmentation boundary comparisons.
+- Conclusions, methodological limitations and future research directions.
+
+
 ## Objectives
 
 - Explore and preprocess NIfTI medical imaging data.
